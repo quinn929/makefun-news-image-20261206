@@ -3,8 +3,9 @@ import { join } from 'node:path';
 
 const MAX_BYTES = 1_048_576;
 const MAX_SIDE = 1024;
+const OUTPUT_NAME = 'entry.png';
 const source = new URL('./entry.png', import.meta.url);
-const output = join(process.env.MAKEFUN_OUTPUT_DIR ?? '/output', 'entry.png');
+const output = join(process.env.MAKEFUN_OUTPUT_DIR ?? '/output', OUTPUT_NAME);
 const bytes = statSync(source).size;
 
 if (bytes > MAX_BYTES) {
