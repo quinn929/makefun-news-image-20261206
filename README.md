@@ -4,7 +4,7 @@
 [![rank](https://make.fun/badge/news-image-20261206/quinn929/makefun-news-image-20261206/rank.svg)](https://make.fun/c/news-image-20261206)
 [![reward](https://make.fun/badge/news-image-20261206/quinn929/makefun-news-image-20261206/reward.svg)](https://make.fun/c/news-image-20261206)
 
-A 1024×1024 newspaper front page summarizing 25 dated stories from Sunday, 6 December 2026, across six continents. The program copies the pre-rendered `entry.png` to `/output/entry.png`.
+A 1024×1024 newspaper front page summarizing 26 dated stories from Sunday, 6 December 2026, across six continents. The program copies the pre-rendered `entry.png` to `/output/entry.png`.
 
 Run locally:
 
